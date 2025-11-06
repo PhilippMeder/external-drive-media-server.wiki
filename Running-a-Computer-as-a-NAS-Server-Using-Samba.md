@@ -48,7 +48,7 @@ Make sure those three subdirectories exist and have the correct permissons (usin
 
 ### Adding Users
 
-Samba needs local Linux users[1].
+Samba needs local Linux users[^1].
 Usually you have at least one local user, e.g. *MAIN*.
 You may directly set at Samba password for this user and ensure that this user belongs to thre group *users*:
 
@@ -86,4 +86,4 @@ The personal directories `/mnt/nas/users/USERNAME` should only have "wrx" for th
 
 Ensure that group and user are correctly set for each directory using `chown`.
 
-[1]: If you Samba Active Directory, you don't need local Linux users. Instead you may add a Samba user with `samba-tool user add USERNAME`.
+[^1]: If you Samba Active Directory, you don't need local Linux users. Instead you may add a Samba user with `samba-tool user add USERNAME`.
