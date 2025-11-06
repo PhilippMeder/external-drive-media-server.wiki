@@ -2,7 +2,7 @@
 
 ### Setting up Samba
 
-Install Sambe with:
+Install Samba with:
 
 ```bash
 sudo apt install samba
@@ -84,6 +84,6 @@ Ensure the directories have the correct Writing/Reading/eXecuting permissons usi
 For example, `/mnt/nas/shared` should have "wrx" for owner and group and (if you want that) "rx" for others.
 The personal directories `/mnt/nas/users/USERNAME` should only have "wrx" for the owner, but either "rx" or no rights for group and others.
 
-Ensure that group and user are correctly set for each directory using `chown`!
+Ensure that group and user are correctly set for each directory using `chown`.
 
 [1]: If you Samba Active Directory, you don't need local Linux users. Instead you may add a Samba user with `samba-tool user add USERNAME`.
